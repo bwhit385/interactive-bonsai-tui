@@ -15,8 +15,8 @@ This project consists of a customized C binary (`cbonsai`) and a Bash wrapper sc
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/yourusername/interactive-bonsai.git
-   cd interactive-bonsai
+   git clone https://github.com/bwhit385/interactive-bonsai-tui.git
+   cd interactive-bonsai-tui
    ```
 
 2. **Compile and Install**:
