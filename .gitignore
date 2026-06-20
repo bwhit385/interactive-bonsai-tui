@@ -1,0 +1,24 @@
+# Compiled binaries
+cbonsai
+vhstree
+vhstui
+
+# Object files
+*.o
+*.out
+
+# macOS specific
+.DS_Store
+
+# C/C++ specific
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Editor directories and files
+.idea
+.vscode
+*.swp
+*.swo
+*~
